@@ -1,0 +1,14 @@
+[api]
+base_url = "https://example.com/"
+
+[database]
+# SQLite (default)
+db_path = "data/app_db.sqlite"
+driver = "sqlite+aiosqlite"
+
+# PostgreSQL (uncomment and fill in to switch)
+# host = "localhost"
+# port = 5432
+# user = "postgres"
+# db_name = "app_db"
+# driver = "postgresql+psycopg3"
